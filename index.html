@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Towfikur Rahman's personal portfolio.">
+  <title>Towfikur Rahman | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="#home">Towfikur<span>.</span>Rahman</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M TOWFIKUR RAHMAN</p>
+        <h1>I create thoughtful <span>digital experiences.</span></h1>
+        <p class="intro">I'm a student and aspiring web developer who enjoys turning ideas into clean, engaging, and user-friendly websites.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Explore my work ↗</a><a class="button secondary" href="#contact">Get in touch</a></div>
+        <p class="availability"><i></i> Always learning. Always building.</p>
+      </div>
+      <div class="hero-visual" aria-label="Decorative purple and pink glowing background">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="glow-dot"></div><div class="initials">TR</div>
+        <span class="floating-label label-top">✦ Creative thinker</span><span class="floating-label label-bottom">⌘ Web developer</span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">ABOUT ME</p><h2>Curious by nature.<br>Creative by design.</h2></div>
+      <div class="about-grid">
+        <article class="panel about-card"><h3>A little about me</h3><p>I'm passionate about technology, design, and creating useful things for the web. I enjoy learning new tools and improving my skills through hands-on projects.</p>
+          <div class="stats"><div><strong>03+</strong><small>Projects</small></div><div><strong>05+</strong><small>Skills</small></div><div><strong>100%</strong><small>Curiosity</small></div></div>
+        </article>
+        <div class="about-description"><p>My approach is simple: understand the goal, keep the experience clear, and pay attention to the details. I like clean layouts, accessible interfaces, and responsive websites that work across devices.</p><p>When I'm not coding, I'm exploring new ideas, learning, and working on my next project. I'm open to collaboration and new opportunities to grow.</p></div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">MY TOOLKIT</p><h2>Skills & technologies</h2><p>A growing toolkit for modern web development.</p></div>
+      <div class="skill-grid">
+        <article class="panel skill"><b>5</b><h3>HTML5</h3><p>Semantic page structure</p></article>
+        <article class="panel skill"><b>✳</b><h3>CSS3</h3><p>Responsive layouts and styling</p></article>
+        <article class="panel skill"><b>JS</b><h3>JavaScript</h3><p>Interactive experiences</p></article>
+        <article class="panel skill"><b>⚛</b><h3>React</h3><p>Reusable UI components</p></article>
+        <article class="panel skill"><b>⌘</b><h3>Git & GitHub</h3><p>Version control</p></article>
+        <article class="panel skill"><b>◇</b><h3>UI Design</h3><p>Clean user interfaces</p></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Projects I'm proud of</h2><p>Replace these sample projects with your own project details and links.</p></div>
+        <div class="project-grid">
+          <article class="panel project"><div class="project-art art-one">NOVA / 01</div><div class="project-content"><h3>Creative Studio Website</h3><p>A clean landing page concept for a creative studio.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+          <article class="panel project"><div class="project-art art-two">FLOW / 02</div><div class="project-content"><h3>Task Manager App</h3><p>A simple dashboard concept for organizing everyday tasks.</p><div class="chips"><span>React</span><span>UI Design</span></div></div></article>
+          <article class="panel project"><div class="project-art art-three">SPACE / 03</div><div class="project-content"><h3>Personal Blog</h3><p>A responsive editorial layout for sharing ideas and tutorials.</p><div class="chips"><span>HTML</span><span>CSS</span><span>Responsive</span></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="section-heading"><p class="eyebrow">GET IN TOUCH</p><h2>Have an idea?<br>Let's make it happen.</h2><p>Send me a message or connect with me through my social profiles.</p></div>
+      <div class="contact-grid">
+        <div class="contact-info panel"><h3>Let's connect</h3><p>I'm happy to hear about projects, questions, and collaboration ideas.</p><a href="mailto:towfikurrahman67@gmail.com">✉ &nbsp; towfikurrahman67@gmail.com</a><p>⌖ &nbsp; Bangladesh</p></div>
+        <form class="panel contact-form" id="contactForm">
+          <label for="name">Your name</label><input id="name" name="name" placeholder="Your name" required>
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="message">Message</label><textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+          <button class="button primary" type="submit">Send message ↗</button><p id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top"><div><a class="brand" href="#home">Towfikur<span>.</span>Rahman</a><p>Thanks for visiting my portfolio. Let's connect and create something meaningful.</p></div>
+        <div class="footer-social"><h3>Find me online</h3>
+          <div class="social-links">
+            <a class="social github" href="https://github.com/towfikur-rahman" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.08c-3.1.68-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.9 2.04 3.37 1.45.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg><span>GitHub</span><b>↗</b>
+            </a>
+            <a class="social linkedin" href="https://www.linkedin.com/in/towfikur-rahman-shojib-7403a230a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.45H4.96V9h2.97v9.45ZM6.44 7.71a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12.01 10.74h-2.96v-4.6c0-1.1-.02-2.52-1.54-2.52-1.54 0-1.78 1.2-1.78 2.44v4.68H9.21V9h2.84v1.29h.04c.4-.74 1.36-1.52 2.8-1.52 3 0 3.56 1.97 3.56 4.53v5.15Z"/></svg><span>LinkedIn</span><b>↗</b>
+            </a>
+            <a class="social facebook" href="https://www.facebook.com/towfikur.rahman.shojib" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8.2h2.76l.41-3.2H13.5V7.56c0-.93.26-1.56 1.59-1.56h1.7V3.14c-.3-.04-1.33-.14-2.54-.14-2.51 0-4.23 1.53-4.23 4.34V9.6H7.18v3.2h2.84V21h3.48Z"/></svg><span>Facebook</span><b>↗</b>
+            </a>
+          </div><a class="email-link" href="mailto:towfikurrahman67@gmail.com">✉ &nbsp; towfikurrahman67@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Towfikur Rahman. All rights reserved.</span><a href="#home">Back to top ↑</a></div>
+    </div>
+  </footer>
+  <button class="back-top" id="backToTop" aria-label="Back to top"><span>↑</span></button>
+</body>
+</html>
